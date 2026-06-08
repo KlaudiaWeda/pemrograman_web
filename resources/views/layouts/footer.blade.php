@@ -6,6 +6,6 @@
 <footer class="text-center mt-4">
     <hr>
     <p class="mb-1">Dosen Pengampu: Pak Nasrul, S.Kom., M.Kom.</p>
-    <p class="mb-1">Nama: Alena Alfiana | NIM: 0110225079 | Prodi: Teknik Informatika</p>
+    <p class="mb-1">Nama: Klaudia Weda | NIM: 0110225169 | Prodi: Teknik Informatika</p>
     <small class="text-muted">© 2026 STT Terpadu Nurul Fikri</small>
 </footer>
